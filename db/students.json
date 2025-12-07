@@ -1,0 +1,15 @@
+{
+    "table_name": "students",
+    "columns": [
+        "id",
+        "name",
+        "cgpa"
+    ],
+    "rows": [
+        [
+            "1",
+            "Yash",
+            "8.5"
+        ]
+    ]
+}
